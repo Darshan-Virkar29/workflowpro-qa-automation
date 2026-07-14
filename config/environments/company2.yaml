@@ -1,0 +1,5 @@
+tenant_id: company2
+host: company2.workflowpro.com
+base_url: https://company2.workflowpro.com
+default_timeout_ms: 20000
+seeded_admin_email_env: COMPANY2_EMAIL

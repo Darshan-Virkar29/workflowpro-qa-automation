@@ -1,0 +1,28 @@
+{
+  "company1": {
+    "admin": {
+      "email": "admin@company1.com",
+      "role": "Admin",
+      "two_fa_enrolled": false
+    },
+    "manager": {
+      "email": "manager@company1.com",
+      "role": "Manager",
+      "two_fa_enrolled": true
+    }
+  },
+  "company2": {
+    "employee": {
+      "email": "user@company2.com",
+      "role": "Employee",
+      "two_fa_enrolled": false
+    }
+  },
+  "sample_projects": [
+    {
+      "name": "QA-Test-Seed-Project-1",
+      "description": "Static seed project used for read-only view tests",
+      "team_members": ["admin@company1.com"]
+    }
+  ]
+}

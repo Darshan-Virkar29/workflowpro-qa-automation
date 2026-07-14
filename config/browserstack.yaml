@@ -1,0 +1,18 @@
+# Small matrix for PR runs; nightly job extends this list
+pr_matrix:
+  - device: iPhone 14
+    os_version: "16"
+  - device: Google Pixel 7
+    os_version: "13"
+
+nightly_matrix:
+  - device: iPhone 14
+    os_version: "16"
+  - device: iPhone SE
+    os_version: "15"
+  - device: Google Pixel 7
+    os_version: "13"
+  - device: Samsung Galaxy S22
+    os_version: "12"
+  - device: iPad Air 4
+    os_version: "16"
